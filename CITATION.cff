@@ -9,7 +9,7 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23219063"
     description: "Concept DOI, always the newest version on Zenodo"
-repository-code: "https://github.com/pragyaangaur/Token-Thermodynamics"
+repository-code: "https://github.com/pragyaangaur/token-thermodynamics"
 license: MIT
 version: "2.0.0"
 date-released: "2026-11-24"
