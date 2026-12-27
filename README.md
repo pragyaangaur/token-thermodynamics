@@ -5,9 +5,11 @@
 
 Softmax sampling in a language model is exactly the Boltzmann distribution of statistical mechanics. This repository builds the rest of the thermodynamics on top of that identity and measures what it buys for hallucination detection.
 
+The [December prefix study](followup/) tracks 6,200 trajectories on Llama 3.2 1B. Across the first 31 steps after the prompt, the geometric mean melting temperature at sampling temperature 1.5 was 37% of the greedy value.
+
 Most of the ideas here were wrong, and the experiments say so. Eight hypotheses were falsified, including one method that worked on the first model, failed to replicate on the second, and has now also failed a clustering-threshold sweep on the first model. It is withdrawn. The negative results are kept in full because they are the most informative part.
 
-Everything runs on a laptop. The headline result reproduces in about one second with no GPU and no model download.
+The archived numerical analysis runs on a laptop. The headline result reproduces in about one second with no GPU and no model download.
 
 ```bash
 pip install -r requirements.txt

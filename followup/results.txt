@@ -1,0 +1,17 @@
+complete across all settings 147
+0.0 survive at 31,95 198 178 cap 177 repeated 15 paired n 198 ratio 95% [1. 1. 1.] all settings 1.0 early 1.0 no repeated 4-gram 1.0
+0.1 survive at 31,95 395 362 cap 360 repeated 27 paired n 197 ratio 95% [0.9992 0.9977 1.0006] all settings 0.9991 early 0.9989 no repeated 4-gram 0.9993
+0.2 survive at 31,95 396 363 cap 360 repeated 29 paired n 196 ratio 95% [0.9999 0.9977 1.0022] all settings 0.9989 early 0.9973 no repeated 4-gram 0.9989
+0.3 survive at 31,95 397 365 cap 363 repeated 38 paired n 197 ratio 95% [0.9988 0.996  1.0017] all settings 0.9989 early 0.9981 no repeated 4-gram 0.9979
+0.4 survive at 31,95 398 363 cap 362 repeated 39 paired n 196 ratio 95% [0.9966 0.9931 1.0001] all settings 0.9965 early 0.9978 no repeated 4-gram 0.9955
+0.5 survive at 31,95 394 366 cap 365 repeated 44 paired n 192 ratio 95% [0.9935 0.99   0.997 ] all settings 0.9951 early 0.9966 no repeated 4-gram 0.9916
+0.6 survive at 31,95 389 354 cap 352 repeated 44 paired n 189 ratio 95% [0.9911 0.9871 0.9951] all settings 0.9922 early 0.9923 no repeated 4-gram 0.9912
+0.7 survive at 31,95 392 358 cap 358 repeated 47 paired n 191 ratio 95% [0.9837 0.9799 0.9874] all settings 0.9839 early 0.9927 no repeated 4-gram 0.9844
+0.8 survive at 31,95 394 359 cap 358 repeated 47 paired n 193 ratio 95% [0.9805 0.9759 0.985 ] all settings 0.9813 early 0.984 no repeated 4-gram 0.9781
+0.9 survive at 31,95 392 355 cap 355 repeated 42 paired n 191 ratio 95% [0.9675 0.9619 0.9729] all settings 0.9657 early 0.9835 no repeated 4-gram 0.967
+1.0 survive at 31,95 392 360 cap 359 repeated 39 paired n 190 ratio 95% [0.9483 0.941  0.9552] all settings 0.9532 early 0.9737 no repeated 4-gram 0.9472
+1.1 survive at 31,95 392 372 cap 372 repeated 34 paired n 191 ratio 95% [0.8864 0.8676 0.9042] all settings 0.8908 early 0.9534 no repeated 4-gram 0.8818
+1.2 survive at 31,95 397 387 cap 387 repeated 14 paired n 195 ratio 95% [0.7244 0.6997 0.7496] all settings 0.7252 early 0.9053 no repeated 4-gram 0.7204
+1.3 survive at 31,95 398 395 cap 395 repeated 6 paired n 196 ratio 95% [0.5465 0.5273 0.5664] all settings 0.5441 early 0.8406 no repeated 4-gram 0.5451
+1.4 survive at 31,95 393 393 cap 393 repeated 1 paired n 191 ratio 95% [0.4206 0.4081 0.4334] all settings 0.4229 early 0.7396 no repeated 4-gram 0.4178
+1.5 survive at 31,95 395 393 cap 393 repeated 0 paired n 193 ratio 95% [0.374  0.3662 0.3822] all settings 0.3744 early 0.6734 no repeated 4-gram 0.3752
