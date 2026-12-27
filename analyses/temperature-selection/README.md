@@ -17,4 +17,18 @@ Run `python3 conditional.py` with NumPy. On the full grid, no temperature succee
 
 The 187 eligible directions cover 121 distinct problems. Same-problem weights score 58.73% on the opposite block, peer weights 55.39% and fixed 0.6 scores 66.31%. The 3.33 point gap uses unrounded scores. Keeping eligibility fixed and relaxing just the success-count match gives 3.93 points. On the 0.1–0.8 grid the corresponding comparison on 198 directions goes the other way, from 2.41 points with count matching to 1.84 without it. This subset is easier than the full set. The two directions reuse observations. Shuffled weights can include the original problem and their quantiles describe a reference distribution, without providing an independent replication.
 
+## How stable is the selection under a different vote order?
+
+Run `python3 order.py` with NumPy. Each row of `ties.csv` records one block of 16 completions for the 15 settings in `votes.csv`. It gives the number of co-leading clusters in the original order, the number of those graded correct, their common size, and correctness under the original and reversed orders. Blocks with no candidate receive zero. The script checks the original decisions against `votes.csv`.
+
+| Scoring rule | Best pooled temperature | Held-out fitted constant | Held-out adaptive search |
+|---|---:|---:|---:|
+| First largest cluster | 0.6 | 39.00% | 39.00% |
+| Reverse each block and recluster | 0.4 | 37.50% | 37.00% |
+| Equal weight on tied leaders | 0.6 | 36.43% | 35.29% |
+
+The first numeric column looks at all problems. The other two fit on training problems only, repeating the same five splits for each rule. For uniform tie breaking we fit and score expected correctness using the original clusters. All training totals use exact integer units. Reversal also changes the order in which cluster representatives are encountered.
+
+At 0.6, 119 of 400 blocks had a tie, and reversal changed correctness on 18 blocks. This retrospective diagnostic reuses the same completions. It does not test fresh draws.
+
 OpenAI Codex prepared this analysis with review and methodological input from Anthropic Claude Opus 5.6.
