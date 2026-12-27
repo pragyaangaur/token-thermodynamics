@@ -32,3 +32,15 @@ The first numeric column looks at all problems. The other two fit on training pr
 At 0.6, 119 of 400 blocks had a tie, and reversal changed correctness on 18 blocks. This retrospective diagnostic reuses the same completions. It does not test fresh draws.
 
 OpenAI Codex prepared this analysis with review and methodological input from Anthropic Claude Opus 5.6.
+
+## Repeating selection within each resample
+
+Run `python3 refit_bootstrap.py` after the vote files are available. For each of 10,000 replicates, draw 40 problems with replacement inside each of the original five folds. Keep all settings and votes for the same problem together. Recalculate the training mean of log peaks, then select a constant and an adaptive rule anew in each training split. These are overlapping fits on the same archive.
+
+| Vote rule | Splits choosing constant 0.6 out of 50,000 | Median adaptive gain (points) | Central 95% of gains (points) |
+| --- | ---: | ---: | ---: |
+| Original order | 35,948 | −1.00 | −4.50 to 2.50 |
+| Reversed order | 9,014 | −0.50 | −3.50 to 3.50 |
+| Uniform among tied leaders | 19,475 | −0.72 | −3.84 to 2.87 |
+
+Each gain is the difference in pooled held-out accuracy in one replicate. The ranges describe sensitivity to the empirical problem mix conditional on the five folds. They do not measure variation from fresh completions.
