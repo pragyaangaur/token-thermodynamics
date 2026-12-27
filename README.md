@@ -16,6 +16,8 @@ pip install -r requirements.txt
 python repro.py
 ```
 
+**Retrospective analysis** · [Test recalibration and voting-block transfer on archived MATH scores](analyses/temperature-selection/README.md)
+
 ## The identity this is built on
 
 Set the energy of a token to the negative of its logit, $E_i = -\ell_i$. Then sampling at temperature $T$ gives
