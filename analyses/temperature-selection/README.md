@@ -44,3 +44,7 @@ Run `python3 refit_bootstrap.py` after the vote files are available. For each of
 | Uniform among tied leaders | 19,475 | −0.72 | −3.84 to 2.87 |
 
 Each gain is the difference in pooled held-out accuracy in one replicate. The ranges describe sensitivity to the empirical problem mix conditional on the five folds. They do not measure variation from fresh completions.
+
+## Why the conversion factor varies
+
+Run `python3 multiplicity.py` here. Requires SymPy. For logits (1, 0, …, 0) with m zeros and x = 1/T, the logarithmic temperature derivative of heat capacity is x tanh((x − log m)/2) − 2. The peak and entropy inflection correspond to products 2 and 3. Above log m the product increases strictly from zero, and below it the product is nonpositive for positive x. At log m plus any fixed positive offset it eventually exceeds 3. Both roots therefore approach log m in absolute distance as m grows. Their ratio exceeds one for every finite m and tends to one. The script checks the derivative and illustrates the ratio for five multiplicities.
