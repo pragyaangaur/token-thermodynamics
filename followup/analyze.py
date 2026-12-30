@@ -17,7 +17,7 @@ def rows(batch):
 def interval(values):
     x = np.array(values, dtype=float)
     means = rng.choice(x, (10000, len(x))).mean(axis=1)
-    return np.round([x.mean(), *np.quantile(means, [0.025, 0.975])], 5)
+    return np.array([x.mean(), *np.quantile(means, [0.025, 0.975])])
 
 
 data = rows(1) + rows(2)
@@ -62,11 +62,11 @@ for t in range(16):
         "paired n",
         len(delta),
         "ratio 95%",
-        np.exp(interval(delta)).round(4),
+        np.exp(interval(delta)).round(6),
         "all settings",
-        round(np.exp(np.mean(d[full])), 4),
+        round(np.exp(np.mean(d[full])), 6),
         "early",
-        round(np.exp(np.nanmean(early[t] - early[0])), 4),
+        round(np.exp(np.nanmean(early[t] - early[0])), 6),
         "no repeated 4-gram",
-        round(np.exp(np.nanmean(clean[t] - clean[0])), 4),
+        round(np.exp(np.nanmean(clean[t] - clean[0])), 6),
     )

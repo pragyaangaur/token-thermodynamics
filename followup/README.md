@@ -8,11 +8,13 @@ The first next-token distribution is shared. After the first draw, a sampled ans
 | 1.0 | 190 | 0.948 | 0.941 to 0.955 |
 | 1.1 | 191 | 0.886 | 0.868 to 0.904 |
 | 1.2 | 195 | 0.724 | 0.700 to 0.750 |
-| 1.3 | 196 | 0.547 | 0.527 to 0.566 |
+| 1.3 | 196 | 0.546 | 0.527 to 0.566 |
 | 1.4 | 191 | 0.421 | 0.408 to 0.433 |
 | 1.5 | 193 | 0.374 | 0.366 to 0.382 |
 
 At 1.5 the ratio was 0.673 over the first eight steps after the prompt and 0.374 over the first 31. Restricting the comparison to the 147 problems complete at every temperature gave 0.374. Excluding paths with a repeated four-token sequence in the first 32 tokens gave 0.375. Prefix choice matters even without that form of repetition.
+
+The ratio at 1.3 is 0.546488731 before rounding. The earlier display of 0.547 rounded the printed four-decimal value again. The table now rounds directly to three decimals.
 
 ## What the ratio measures
 
